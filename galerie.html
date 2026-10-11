@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie — Résidence Ste Cécilia, Lokossa</title>
+  <meta name="description" content="Galerie photos de l'hôtel Résidence Ste Cécilia à Lokossa : chambres, réception, restaurant, piscine, terrasse — images d'illustration." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">S</span>
+          <span class="brand-name">Résidence Ste Cécilia<small>Lokossa · Bénin</small></span>
+        </a>
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="navLinks" class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="chambres.html">Chambres</a></li>
+          <li><a href="galerie.html" aria-current="page">Galerie</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a class="btn btn-sm" href="tel:+22961077453">Appeler</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+  <div id="read-progress" aria-hidden="true"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Galerie</p>
+        <h1 data-reveal>La résidence en <em>images</em></h1>
+        <p style="color:#cfd8d0;max-width:520px;margin:1rem auto 0" data-reveal>
+          Images d'illustration de nos espaces. Cliquez sur une photo pour l'agrandir.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Photos">
+      <div class="container">
+        <div class="gallery-grid" data-reveal>
+          <button class="g-item g-photo g-big" type="button">
+            <img src="img/hero-hotel.jpg" alt="Façade de la Résidence Ste Cécilia" loading="lazy" />
+            <span class="g-label">Façade extérieure</span>
+          </button>
+          <button class="g-item g-photo " type="button" data-pano="img/pano-chambre.jpg" data-pano-label="Chambre">
+            <img src="img/chambre-double.jpg" alt="Chambre de la résidence" loading="lazy" />
+            <span class="g-badge g-360">360°</span>
+            <span class="g-label">Chambre</span>
+          </button>
+          <button class="g-item g-photo" type="button" data-pano="img/pano-reception.jpg" data-pano-label="Réception">
+            <img src="img/reception.jpg" alt="Réception de la résidence" loading="lazy" />
+            <span class="g-badge g-360">360°</span>
+            <span class="g-label">Réception</span>
+          </button>
+          <button class="g-item g-photo" type="button" data-pano="img/pano-terrasse.jpg" data-pano-label="Terrasse">
+            <img src="img/terrasse.jpg" alt="Terrasse de la résidence" loading="lazy" />
+            <span class="g-badge g-360">360°</span>
+            <span class="g-label">Terrasse</span>
+          </button>
+          <button class="g-item g-photo" type="button">
+            <img src="img/exterieur-nuit.jpg" alt="Vue de la résidence" loading="lazy" />
+            <span class="g-label">Vue extérieure</span>
+          </button>
+          <button class="g-item g-photo" type="button">
+            <img src="img/lobby.jpg" alt="Espace de la résidence" loading="lazy" />
+            <span class="g-label">Espace détente</span>
+          </button>
+          <button class="g-item g-photo" type="button">
+            <img src="img/chambre-simple.jpg" alt="Intérieur d'une chambre" loading="lazy" />
+            <span class="g-label">Chambre — intérieur</span>
+          </button>
+          <button class="g-item g-photo" type="button">
+            <img src="img/suite-salon.jpg" alt="Intérieur de la résidence" loading="lazy" />
+            <span class="g-label">Salon</span>
+          </button>
+          <button class="g-item g-photo" type="button">
+            <img src="img/restaurant.jpg" alt="Espace de restauration" loading="lazy" />
+            <span class="g-label">Restaurant</span>
+          </button>
+          <button class="g-item g-photo" type="button">
+            <img src="img/petit-dej.jpg" alt="Espace de la résidence" loading="lazy" />
+            <span class="g-label">Espace commun</span>
+          </button>
+          <button class="g-item g-photo" type="button">
+            <img src="img/chambre-luxe.jpg" alt="Chambre climatisée" loading="lazy" />
+            <span class="g-label">Chambre climatisée</span>
+          </button>
+          <button class="g-item g-photo" type="button">
+            <img src="img/chambre-coin-nuit.jpg" alt="Coin nuit" loading="lazy" />
+            <span class="g-label">Coin nuit</span>
+          </button>
+          <button class="g-item g-photo" type="button">
+            <img src="img/terrasse.jpg" alt="Terrasse de la résidence" loading="lazy" />
+            <span class="g-label">Terrasse de nuit</span>
+          </button>
+        </div>
+        <p style="text-align:center;margin-top:var(--sp-2);color:var(--ink-soft);font-size:.88rem">
+          Images d'illustration (Unsplash, licence gratuite). Les photos réelles seront ajoutées prochainement.
+        </p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <h2>Envie de voir les chambres en vrai ?</h2>
+        <a class="btn" href="tel:+22961077453">Planifier une visite</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Visionneuse photo">
+    <button class="lb-close" type="button" aria-label="Fermer">✕</button>
+    <button class="lb-prev" type="button" aria-label="Photo précédente">‹</button>
+    <figure class="lb-figure" id="lightbox-content">
+      <img src="" alt="" />
+      <figcaption></figcaption>
+    </figure>
+    <button class="lb-next" type="button" aria-label="Photo suivante">›</button>
+  </div>
+
+  <!-- Vue 360° -->
+  <div class="pano-viewer" id="pano-viewer" hidden role="dialog" aria-modal="true" aria-label="Vue 360 degrés">
+    <canvas id="pano-canvas"></canvas>
+    <div class="pano-hint" id="pano-hint">🖱️ Glissez pour regarder autour de vous · molette = zoom</div>
+    <div class="pano-bar">
+      <span class="pano-title" id="pano-title"></span>
+      <button class="lb-close" type="button" id="pano-close" aria-label="Fermer la vue 360">✕</button>
+    </div>
+  </div>
+  <script src="js/three.min.js"></script>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-mark">S</span>
+            <span class="brand-name">Résidence Ste Cécilia</span>
+          </a>
+          <p class="footer-tag">Hébergement de standing à Lokossa — confort, calme et accueil chaleureux au Bénin.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="chambres.html">Chambres</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+22961077453">+229 61 07 74 53</a></li>
+            <li><a href="https://wa.me/22961077453" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li>MP5F+WP, Lokossa, Bénin</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Résidence Ste Cécilia — Lokossa, Bénin. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="call-fab" href="tel:+22961077453" aria-label="Appeler la Résidence Ste Cécilia">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

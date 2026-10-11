@@ -1,0 +1,8 @@
+# Fichiers temporaires OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# PDF source local non nécessaire au site
+# (le PDF Google Maps reste en local, pas sur le repo public)
+*.pdf

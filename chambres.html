@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nos chambres — Résidence Ste Cécilia, Lokossa</title>
+  <meta name="description" content="Découvrez les chambres de la Résidence Ste Cécilia à Lokossa : simples, doubles et suites, toutes climatisées et meublées avec soin." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">S</span>
+          <span class="brand-name">Résidence Ste Cécilia<small>Lokossa · Bénin</small></span>
+        </a>
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="navLinks" class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="chambres.html" aria-current="page">Chambres</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a class="btn btn-sm" href="tel:+22961077453">Appeler</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+  <div id="read-progress" aria-hidden="true"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Nos hébergements</p>
+        <h1 data-reveal>Trouvez <em>votre chambre</em></h1>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Chambres">
+      <div class="container">
+        <div class="rooms-grid">
+          <article class="room-card" data-reveal>
+            <div class="room-banner rb-green">
+              <div><h3>Chambre Simple</h3><p>Idéale pour un voyageur seul.</p></div>
+            </div>
+            <div class="room-body">
+              <div class="room-features">
+                <span class="chip">1 personne</span>
+                <span class="chip">Climatisation</span>
+                <span class="chip">TV</span>
+                <span class="chip gold">Salle d'eau privée</span>
+              </div>
+              <p>Lit confortable, table de travail et climatisation silencieuse, dans un cadre calme et propre.</p>
+              <span class="price-tag">8 000 FCFA <small>/ nuit</small></span>
+              <a class="btn" href="tel:+22961077453">Réserver cette chambre</a>
+            </div>
+          </article>
+          <article class="room-card" data-reveal>
+            <div class="room-banner rb-terra">
+              <div><h3>Chambre Double</h3><p>Un grand lit pour deux.</p></div>
+            </div>
+            <div class="room-body">
+              <div class="room-features">
+                <span class="chip">2 personnes</span>
+                <span class="chip">Climatisation</span>
+                <span class="chip">TV + Wi-Fi</span>
+                <span class="chip gold">Salle d'eau privée</span>
+              </div>
+              <p>Grand lit double, rangements et espace de détente — parfait pour un séjour à deux.</p>
+              <span class="price-tag">12 000 FCFA <small>/ nuit</small></span>
+              <a class="btn" href="tel:+22961077453">Réserver cette chambre</a>
+            </div>
+          </article>
+          <article class="room-card" data-reveal>
+            <div class="room-banner rb-gold">
+              <div><h3>Suite / Appartement</h3><p>Salon séparé et kitchenette.</p></div>
+            </div>
+            <div class="room-body">
+              <div class="room-features">
+                <span class="chip">Famille / longue durée</span>
+                <span class="chip">Salon séparé</span>
+                <span class="chip gold">Kitchenette équipée</span>
+              </div>
+              <p>Idéal pour un séjour prolongé ou en famille : chambre climatisée, salon indépendant et kitchenette.</p>
+              <span class="price-tag">Sur demande</span>
+              <a class="btn" href="tel:+22961077453">Demander le tarif</a>
+            </div>
+          </article>
+        </div>
+        <p style="text-align:center;margin-top:var(--sp-3);color:var(--ink-soft)">
+          Tarifs indicatifs — appelez-nous au <a href="tel:+22961077453"><strong>+229 61 07 74 53</strong></a> pour confirmer les disponibilités.
+        </p>
+
+        <div class="section-head" style="margin-top:var(--sp-4)" data-reveal>
+          <p class="eyebrow">En images</p>
+          <h2>Les chambres <em>en vrai</em></h2>
+        </div>
+        <div class="gallery-grid" data-reveal>
+          <a class="g-item g-photo g-big" href="galerie.html" aria-label="Voir la galerie : chambre">
+            <img src="img/chambre-simple.jpg" alt="Intérieur d'une chambre" loading="lazy" />
+            <span class="g-label">Chambre</span>
+          </a>
+          <a class="g-item g-photo" href="galerie.html" aria-label="Voir la galerie : chambre climatisée">
+            <img src="img/chambre-luxe.jpg" alt="Chambre climatisée" loading="lazy" />
+            <span class="g-label">Chambre climatisée</span>
+          </a>
+          <a class="g-item g-photo" href="galerie.html" aria-label="Voir la galerie : coin nuit">
+            <img src="img/chambre-coin-nuit.jpg" alt="Coin nuit" loading="lazy" />
+            <span class="g-label">Coin nuit</span>
+          </a>
+          <a class="g-item g-photo" href="galerie.html" aria-label="Voir la galerie : salon">
+            <img src="img/suite-salon.jpg" alt="Salon de la suite" loading="lazy" />
+            <span class="g-label">Salon de la suite</span>
+          </a>
+          <a class="g-item g-photo" href="galerie.html" aria-label="Voir la galerie : restaurant">
+            <img src="img/restaurant.jpg" alt="Restaurant" loading="lazy" />
+            <span class="g-label">Restaurant</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <h2>Une chambre disponible pour vos dates ?</h2>
+        <a class="btn" href="tel:+22961077453">Appeler la réception</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-mark">S</span>
+            <span class="brand-name">Résidence Ste Cécilia</span>
+          </a>
+          <p class="footer-tag">Hébergement de standing à Lokossa — confort, calme et accueil chaleureux au Bénin.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="chambres.html">Chambres</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+22961077453">+229 61 07 74 53</a></li>
+            <li><a href="https://wa.me/22961077453" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li>MP5F+WP, Lokossa, Bénin</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Résidence Ste Cécilia — Lokossa, Bénin. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="call-fab" href="tel:+22961077453" aria-label="Appeler la Résidence Ste Cécilia">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
